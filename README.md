@@ -115,7 +115,7 @@ const aakash = {
 | Project | Stack | Highlights |
 |---|---|---|
 | **[CureConnect – Healthcare Appointment System](https://github.com/mraakashramraj-star)** | React.js, JavaScript, HTML, CSS | Java full-stack app enabling patients to book & manage doctor appointments online, with user login, appointment scheduling, and patient record management |
-| **[Smart Waste Segregation System](https://github.com/mraakashramraj-star)** | React.js, JavaScript, HTML, CSS, IoT | Automatically identifies and separates waste types using IoT sensors and a microcontroller to improve eco-friendly disposal efficiency |
+| **[E-Consult AI – AI-Powered Public Feedback Analysis System](https://econsult-ai-frontend.onrender.com/analytics)** | React.js, Vite, Tailwind CSS, Python, FastAPI, Pandas, SQLAlchemy, PostgreSQL, Render | AI-driven platform analyzing public e-consultation comments with sentiment analysis, summarization, and an analytics dashboard — built for Smart India Hackathon 2025 |
 
 </div>
 
